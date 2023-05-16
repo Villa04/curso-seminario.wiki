@@ -1,2 +1,0 @@
-[Plantilla_B_sica_de_una_presentaci_n_Beamer_en_espa_ol__1_.pdf](https://github.com/Villa04/curso-seminario/files/11329062/Plantilla_B_sica_de_una_presentaci_n_Beamer_en_espa_ol__1_.pdf)
-https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:ecf4af0b-2053-36e3-bbb5-4067a6fb4301
