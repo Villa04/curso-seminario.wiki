@@ -1,0 +1,1 @@
+[Plantilla_Básica_de_una_presentación_Beamer_en_español____.pdf](https://github.com/Villa04/curso-seminario/files/11493935/Plantilla_Basica_de_una_presentacion_Beamer_en_espanol____.pdf)
